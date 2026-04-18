@@ -1,0 +1,13 @@
+{
+  "project_name": "Vision-Language Model Training on VK Open Data",
+  "data_source": "https://huggingface.co/collections/deepvk/vision-language-modeling",
+  "datasets_used": [
+    "GQA-ru",
+    "MMBENCH-ru"
+  ],
+  "model_architecture": "ViT-GPT-2",
+  "training_samples": 300,
+  "evaluation_samples": 20,
+  "accuracy": 0.0,
+  "status": "completed"
+}

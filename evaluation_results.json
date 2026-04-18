@@ -1,0 +1,146 @@
+{
+  "accuracy": 0.0,
+  "total_samples": 20,
+  "results": [
+    {
+      "sample_id": 1,
+      "question": "Пасмурно?",
+      "true_answer": "нет",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 2,
+      "question": "Кто носит платье?",
+      "true_answer": "женщины",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 3,
+      "question": "Посуда на столе выглядит чистой и черной?",
+      "true_answer": "нет",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 4,
+      "question": "Носит ли мокрый на вид серфер гидрокостюм?",
+      "true_answer": "да",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 5,
+      "question": "Какой высоты стул внизу фотографии?",
+      "true_answer": "низкий",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 6,
+      "question": "Какое устройство находится на столе?",
+      "true_answer": "клавиатура",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 7,
+      "question": "Над чем летит самолёт?",
+      "true_answer": "океан",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 8,
+      "question": "Какого цвета штаны?",
+      "true_answer": "красные",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 9,
+      "question": "Земля синяя или коричневая?",
+      "true_answer": "коричневая",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 10,
+      "question": "Что находится вокруг открытого окна?",
+      "true_answer": "шторы",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 11,
+      "question": "Что вокруг окна?",
+      "true_answer": "занавески",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 12,
+      "question": "Кто стоит у стола?",
+      "true_answer": "женщина",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 13,
+      "question": "Есть ли шторы справа от кровати?",
+      "true_answer": "да",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 14,
+      "question": "Что висит над школьной доской?",
+      "true_answer": "картина",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 15,
+      "question": "Торт на блюде?",
+      "true_answer": "нет",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 16,
+      "question": "Человек справа от чашки носит джинсы?",
+      "true_answer": "да",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 17,
+      "question": "Какое устройство находится рядом с ковриком для мыши?",
+      "true_answer": "клавиатура",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 18,
+      "question": "Выглядит ли свитер открытым и синим?",
+      "true_answer": "да",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 19,
+      "question": "Куртка с длинными рукавами и черная?",
+      "true_answer": "да",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    },
+    {
+      "sample_id": 20,
+      "question": "Есть ли кровати рядом с маленькой розеткой?",
+      "true_answer": "да",
+      "predicted_answer": "[Model prediction would appear here]",
+      "correct": false
+    }
+  ]
+}
